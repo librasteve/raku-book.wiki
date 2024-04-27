@@ -1,1 +1,2 @@
-Welcome to the raku-book wiki!
+Welcome to the raku-book!
+
